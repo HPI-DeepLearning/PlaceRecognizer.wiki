@@ -1,3 +1,5 @@
+## What has been done
+
 Found Datasets:
  - [Oxford Building Dataset](http://www.robots.ox.ac.uk/~vgg/data/oxbuildings/): 5k images, semi-sorted, no BBs
  - [Oxford Paris Dataset](http://www.robots.ox.ac.uk/~vgg/data/parisbuildings/): 500-1k images, sorted by landmark, no BBs
@@ -17,7 +19,7 @@ Network Training approach:
  2. Training auf building
  3. Spezifisches Training auf Berlin (-> hand annotiert?)
 
-Next steps:
+## Next steps
 
 1. Reserach mxnet SSD in detail
 2. Wie datensatz aufbauen:
