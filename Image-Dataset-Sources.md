@@ -1,4 +1,4 @@
-* [Cityscapes Dataset](https://www.cityscapes-dataset.com): per-pixel labels (-> BB extraction via script possible), has buildings category, *needs registration and moderator approval*
+* [Cityscapes Dataset](https://www.cityscapes-dataset.com): per-pixel labels with names(!) (-> BB extraction via script possible), has buildings category, *needs registration and moderator approval*
 * [Oxford Building Dataset](http://www.robots.ox.ac.uk/~vgg/data/oxbuildings/): 5k images, semi-sorted, no BBs
 * [Oxford Paris Dataset](http://www.robots.ox.ac.uk/~vgg/data/parisbuildings/): 500-1k images, sorted by landmark, no BBs
 * [LabelMe](people.csail.mit.edu/brussell/research/LabelMe/): has per-pixel labels (-> BB extraction via script possible)
