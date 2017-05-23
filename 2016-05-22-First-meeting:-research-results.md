@@ -28,6 +28,5 @@ Next steps:
    * MaskRCNN?
 
 Who:
-
-Adrian: Labels to BB (LabelMe datensatz)
-Arthur: Test der Bilder mit SSD
+* Adrian: Labels to BB (LabelMe datensatz)
+* Arthur: Test der Bilder mit SSD
