@@ -13,8 +13,9 @@ Discussion:
   --> use for pre-training to aid model training
   --> Arthur: 3D renderings / Martin: photogammetry
  - Fabian: found a thesis: memory efficient database for mobile image search --> research how its done, anything we can use? 
---> Here is the link to the thesis: [Memory-efficient image databases for mobile visual search](https://drive.google.com/file/d/0B05praa_NLuYTGwwLVRMRnY2RGM/view)
---> A link to his page: [David M. Chen](https://sites.google.com/site/chenmodavid/mobile-visual-search)
+
+___Here is the link to the thesis: [Memory-efficient image databases for mobile visual search](https://drive.google.com/file/d/0B05praa_NLuYTGwwLVRMRnY2RGM/view)
+___A link to his page: [David M. Chen](https://sites.google.com/site/chenmodavid/mobile-visual-search)
 
 Network Training approach:
  1. General training e.g. imgnet
