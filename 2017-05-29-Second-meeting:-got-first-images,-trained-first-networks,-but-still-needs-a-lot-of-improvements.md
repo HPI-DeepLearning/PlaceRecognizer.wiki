@@ -1,6 +1,7 @@
 ## What has been done
 
-Arthur [exmaple images are stored here](http://imgur.com/a/231dR):
+Arthur:
+ - ([click here for example images](http://imgur.com/a/231dR))
  - Flickr API downloader: got 500 pics each for reichstag, brandenburger tor, dom and rathaus
  - segmentation with ademxapp: works quite fine, recognizes "bulding" pixels
  - Postprocessing of these labels with erode/dilate, BB-generation based on the result
