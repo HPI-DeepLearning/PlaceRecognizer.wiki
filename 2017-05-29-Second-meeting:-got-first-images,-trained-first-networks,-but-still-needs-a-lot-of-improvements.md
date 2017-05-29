@@ -38,7 +38,7 @@ Torben:
   - Allgemein: trainingsdaten auf server speichern
   - Adrian: set up on server: Virtual env python --> virtualenvwrapper  
   - Adrian + Fabian: SSD auf buildings / non buildings trainieren (goal: BB generation for arbitrary buildings)
-  - Manuel: 7k images with non-buildings to help Adrian's training
+  - Martin: 7k images with non-buildings to help Adrian's training
   - Arthur + Torben: get more flickr data (Arthur: Brandenburger Tor, Reichstag, Rotes Rathaus, Dom; Torben: Gedächtniskirche, Fernsehturm)
   - A+T: postprocessing of flickr data (goal: high quality training set for SSD)
   - A+T: train SSD with flickr data
