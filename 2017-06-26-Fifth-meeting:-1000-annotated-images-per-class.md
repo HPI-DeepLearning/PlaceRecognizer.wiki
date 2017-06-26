@@ -2,6 +2,27 @@ Torben + Arthur:
  - Added "none" class with uninteresting buildings + train on network: works well to reduce false positives, but fernsehturm   stays problematic (false positives, low mAP in general)  
  - By now we have 1000 annotated images per class, 900 a  re used for training and 100 for validation  
   
+```
+with none class: 
+
+INFO:root:Epoch[16] Validation-berlinerdom=0.935180
+INFO:root:Epoch[16] Validation-brandenburgertor=0.926094
+INFO:root:Epoch[16] Validation-fernsehturm=0.616297
+INFO:root:Epoch[16] Validation-none=0.869097
+INFO:root:Epoch[16] Validation-reichstag=0.949316
+INFO:root:Epoch[16] Validation-rotesrathaus=0.883282
+INFO:root:Epoch[16] Validation-mAP=0.863211
+
+without none class:
+
+INFO:root:Epoch[16] Validation-berlinerdom=0.924526
+INFO:root:Epoch[16] Validation-brandenburgertor=0.921344
+INFO:root:Epoch[16] Validation-fernsehturm=0.585849
+INFO:root:Epoch[16] Validation-reichstag=0.923387
+INFO:root:Epoch[16] Validation-rotesrathaus=0.878167
+INFO:root:Epoch[16] Validation-mAP=0.846654
+
+```
 Ideas:
  - Visual Backprop tool to visualize what is leaned as "Fernsehturm" (mitarbeit von uns? --> Christian)
     Auf basis von einem Bild bekommt man zurück 
