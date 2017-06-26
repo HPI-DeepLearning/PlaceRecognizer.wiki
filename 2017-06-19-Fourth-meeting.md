@@ -3,7 +3,7 @@ Adrian:
  - Dieser Ansatz wird nicht unbedingt weitertrainiert
 
 Torben + Arthur:
- - Workflow überarbeitet (flickr fetching, auto annotating, manual annotation, ssd training) und auf server deployed
+ - Workflow überarbeitet (flickr fetching, auto annotating, manual annotation, ssd training) und auf server deployed. [Bild überarbeiteter Workflow](http://imgur.com/a/cHJEm). Der kicker: Geringe anzahl an bildern wird manuell annotiert, dann wird ssd trainiert, und auf den trainingsergebnissen mehr bilder annotiert, deren automatische annotationen in einem sehr schnellen ja/nein Verfahren entweder als ground-truth übernommen werden oder (für diese annotationsrunde) verworfen werden.
  - mAP werte gut (>80% bis auf fernsehturm), aber false positives (es wird oft irgendeine klasse erkannt, auch wenn keine klasse auf dem testbild ist)
 
 Suggestions: 
