@@ -1,11 +1,11 @@
 Torben + Arthur:
-	- Added "none" class with uninteresting buildings + train on network: works well to reduce false positives, but fernsehturm stays problematic (false positives, low mAP in general)
-	- By now we have 1000 annotated images per class, 900 are used for training and 100 for validation
-
-	Ideas:
-	- Visual Backprop tool to visualize what is leaned as "Fernsehturm" (mitarbeit von uns? --> Christian)
-	  Auf basis von einem Bild bekommt man zurück 
-	- Use MX-Net internal data augmentation? (flip, random crops, color value shifting...?)
+ - Added "none" class with uninteresting buildings + train on network: works well to reduce false positives, but fernsehturm   stays problematic (false positives, low mAP in general)  
+ - By now we have 1000 annotated images per class, 900 a  re used for training and 100 for validation  
+  
+Ideas:
+ - Visual Backprop tool to visualize what is leaned as "Fernsehturm" (mitarbeit von uns? --> Christian)
+    Auf basis von einem Bild bekommt man zurück 
+ - Use MX-Net internal data augmentation? (flip, random crops, color value shifting...?)
 
 Adrian:
  - Uses ResNet 101 for SSD
