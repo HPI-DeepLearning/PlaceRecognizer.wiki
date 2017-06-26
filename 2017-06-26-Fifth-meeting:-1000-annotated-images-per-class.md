@@ -1,5 +1,5 @@
 Torben + Arthur:
- - Added "none" class with uninteresting buildings + train on network: works well to reduce false positives, but fernsehturm   stays problematic (false positives, low mAP in general)  
+ - Added "none" class with uninteresting buildings + train on network: works well to reduce false positives, but fernsehturm   stays problematic (false positives, low mAP in general)  [Example images](http://imgur.com/a/sblop)
  - By now we have 1000 annotated images per class, 900 a  re used for training and 100 for validation  
   
 ```
