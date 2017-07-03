@@ -1,5 +1,5 @@
 Adrian: 
- - Resnet18, resnet34, resnet101 pre trained: trainiert, gute ergebnisse, bis auf fernsehturm, der immer sehr schlecht (0.2) bleibt. pretrained oder nicht macht für die anderen klassen keinen großen unterschied
+ - Resnet18, resnet34, resnet101 pre trained: trainiert, gute ergebnisse, bis auf fernsehturm, der immer sehr schlecht (0.2) bleibt. pretrained oder nicht macht für die anderen klassen keinen großen unterschied. [Images](http://imgur.com/a/SQxFt)
  - keine großen unterschiede zwischen resnet18 und resnet34
  - <insert images>
 
